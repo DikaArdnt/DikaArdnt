@@ -106,7 +106,7 @@ Hobbies: Watching Anime, Read Manga, and Listening Music
 
 | Name | Description | Link |
 |---------|-------------|------|
-| **Hisoka** | Hisoka is a WhatsApp Bot hosting service built to streamline automation management. | [Show](https://hisoka.net) |
+| **Hisoka** | HisokaLabs is an independent open-source collective. We explore ideas, solve practical challenges, and build a wide variety of software tools, libraries, and experiments in public. | [Show](https://hisoka.net) |
 | **KuaLat** | Boost your campaigns by creating dynamic Links, QR codes and Bio Pages and get instant analytics. | [Show](https://kua.lat) |
 
 </p>
