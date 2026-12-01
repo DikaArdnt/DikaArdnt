@@ -107,7 +107,7 @@ Hobbies: Watching Anime, Read Manga, and Listening Music
 | Name | Description | Link |
 |---------|-------------|------|
 | **Hisoka** | HisokaLabs is an independent open-source collective. We explore ideas, solve practical challenges, and build a wide variety of software tools, libraries, and experiments in public. | [Show](https://hisoka.net) |
-| **KuaLat** | Boost your campaigns by creating dynamic Links, QR codes and Bio Pages and get instant analytics. | [Show](https://kua.lat) |
+| **KuaLat** | All-in-one link platform for URL shortening, bio links, and QR code generation. Create, manage, and share links easily with Kua.lat. | [Show](https://kua.lat) |
 
 </p>
 </div>
